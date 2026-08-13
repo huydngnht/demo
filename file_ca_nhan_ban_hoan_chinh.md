@@ -1,4 +1,4 @@
-# FILE CÁ NHÂN BẢN HOÀN CHỈNH
+# FILE CÁ NHÂN BẢN HOÀN CHỈNH 1
 
 ## 1. NORTH STAR — Hướng đi dài hạn
 
